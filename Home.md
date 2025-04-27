@@ -5,4 +5,5 @@ Projekt zakładał możliwości generowanie treści na bazie własnych prompt-ó
 2. obrazów (przy wykorzystaniu modelu "dall-e-3")
 
 Ad.1. Funkcjonalność realizowana jest w 3 krokach: 
+* 
 ![app_tekst_chat](https://github.com/user-attachments/assets/ff35cdb2-1ad6-4a4b-a0bb-875ab5682f7d)
